@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#E25C3D" />
+    <meta name="color-scheme" content="light dark" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="canonical" href="https://store.agentics.org" />
+    <link rel="alternate" hreflang="en" href="https://store.agentics.org" />
+
+    <title>Agentics Store — Official Agentics Foundation Merch</title>
+    <meta name="description" content="Official Agentics Foundation merchandise. Premium print-on-demand apparel, mugs, hoodies, hats, and accessories — built to last, fulfilled responsibly." />
+    <meta name="keywords" content="Agentics, Agentics Foundation, merch, store, AI agents, hoodie, t-shirt, mug, print on demand" />
+    <meta name="author" content="Agentics Foundation" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+
+    <meta property="og:site_name" content="Agentics Store" />
+    <meta property="og:title" content="Agentics Store — Official Agentics Foundation Merch" />
+    <meta property="og:description" content="Official Agentics Foundation merchandise. Print-on-demand apparel, mugs, hoodies, hats, and accessories." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://store.agentics.org" />
+    <meta property="og:image" content="https://store.agentics.org/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_US" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Agentics Store" />
+    <meta name="twitter:description" content="Official Agentics Foundation merchandise." />
+    <meta name="twitter:image" content="https://store.agentics.org/og-image.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://us-central1-agenticsorg.cloudfunctions.net" />
+    <link rel="dns-prefetch" href="https://files.cdn.printful.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Agentics Foundation",
+        "url": "https://agentics.org",
+        "logo": "https://agentics.org/favicon.svg",
+        "sameAs": ["https://store.agentics.org"]
+      }
+    </script>
+
+    <!-- First-party analytics: served via nginx proxy so adblockers don't kill it. -->
+    <script src="/api/analytics.js"></script>
+    <script>
+      window.CognitumAnalytics && window.CognitumAnalytics.init({
+        endpoint: '/api/track',
+        siteId: 'agentics-store'
+      });
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="font-family: sans-serif; padding: 2rem; text-align: center;">
+        The Agentics Store requires JavaScript. Visit <a href="https://agentics.org">agentics.org</a> for more.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

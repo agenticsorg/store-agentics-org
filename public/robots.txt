@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /checkout
+Disallow: /cart
+Disallow: /order/success
+Disallow: /api/
+
+Sitemap: https://store.agentics.org/sitemap.xml
