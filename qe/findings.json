@@ -1,0 +1,140 @@
+{
+  "findings": [],
+  "consoleErrors": [
+    {
+      "url": "http://localhost:8080/",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "url": "http://localhost:8080/",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "url": "http://localhost:8080/catalog",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "url": "http://localhost:8080/product/0FaCatH48H9OLJTAe59A",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "url": "http://localhost:8080/cart",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "url": "http://localhost:8080/product/0FaCatH48H9OLJTAe59A",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "url": "http://localhost:8080/cart",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "url": "http://localhost:8080/product/0FaCatH48H9OLJTAe59A",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "url": "http://localhost:8080/catalog",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "url": "http://localhost:8080/product/5NXLrinKrcJa2OI2fex4",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "url": "http://localhost:8080/cart",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "url": "http://localhost:8080/checkout",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "url": "http://localhost:8080/order/success?session_id=cs_test_bogus",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "url": "http://localhost:8080/order/success",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "url": "http://localhost:8080/order",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "url": "http://localhost:8080/does/not/exist",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "url": "http://localhost:8080/",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ],
+  "networkErrors": [
+    {
+      "url": "https://us-central1-agenticsorg.cloudfunctions.net/storeListProducts",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://checkout.stripe.com/c/pay/cs_test_b1upn77XQ6ha3IQFzley7wYmOpOVE1qF3WvcnsVk53HCELG0GatkdRzEQB",
+      "failure": "net::ERR_FAILED"
+    }
+  ],
+  "networkLog": [
+    {
+      "url": "https://us-central1-agenticsorg.cloudfunctions.net/storeListProducts",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "url": "https://us-central1-agenticsorg.cloudfunctions.net/storeListProducts",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "url": "https://us-central1-agenticsorg.cloudfunctions.net/storeGetProduct?id=0FaCatH48H9OLJTAe59A",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "url": "https://us-central1-agenticsorg.cloudfunctions.net/storeGetProduct?id=0FaCatH48H9OLJTAe59A",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "url": "https://us-central1-agenticsorg.cloudfunctions.net/storeGetProduct?id=0FaCatH48H9OLJTAe59A",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "url": "https://us-central1-agenticsorg.cloudfunctions.net/storeListProducts",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "url": "https://us-central1-agenticsorg.cloudfunctions.net/storeGetProduct?id=5NXLrinKrcJa2OI2fex4",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "url": "https://us-central1-agenticsorg.cloudfunctions.net/storeShippingRates",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "url": "https://us-central1-agenticsorg.cloudfunctions.net/storeCreateCheckoutSession",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "url": "https://us-central1-agenticsorg.cloudfunctions.net/storeGetOrderBySession?sessionId=cs_test_bogus",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "url": "https://us-central1-agenticsorg.cloudfunctions.net/storeListProducts",
+      "status": 200,
+      "method": "GET"
+    }
+  ]
+}

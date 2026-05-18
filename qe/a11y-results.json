@@ -1,0 +1,207 @@
+{
+  "404": {
+    "url": "/this/page/missing",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+        "nodes": 1,
+        "sampleSelectors": [
+          ".hover\\:bg-primary\\/90"
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/heading-order?application=axeAPI",
+        "nodes": 1,
+        "sampleSelectors": [
+          "div:nth-child(2) > h4"
+        ]
+      }
+    ],
+    "incompleteCount": 1,
+    "passes": 37
+  },
+  "home": {
+    "url": "/",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+        "nodes": 6,
+        "sampleSelectors": [
+          ".hover\\:bg-primary\\/90",
+          ".underline-offset-4",
+          "a[href$=\"0FaCatH48H9OLJTAe59A\"] > .rounded-lg.bg-card.text-card-foreground > .p-4 > .mt-2.justify-between.flex > .text-primary"
+        ]
+      }
+    ],
+    "incompleteCount": 1,
+    "passes": 38
+  },
+  "catalog": {
+    "url": "/catalog",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+        "nodes": 21,
+        "sampleSelectors": [
+          "a[aria-current=\"page\"]",
+          "a[href$=\"0FaCatH48H9OLJTAe59A\"] > .rounded-lg.bg-card.text-card-foreground > .p-4 > .mt-2.justify-between.flex > .text-primary",
+          "a[href$=\"5NXLrinKrcJa2OI2fex4\"] > .rounded-lg.bg-card.text-card-foreground > .p-4 > .mt-2.justify-between.flex > .text-primary"
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/heading-order?application=axeAPI",
+        "nodes": 1,
+        "sampleSelectors": [
+          "a[href$=\"0FaCatH48H9OLJTAe59A\"] > .rounded-lg.bg-card.text-card-foreground > .p-4 > h3"
+        ]
+      }
+    ],
+    "incompleteCount": 1,
+    "passes": 41
+  },
+  "cart-empty": {
+    "url": "/cart",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+        "nodes": 1,
+        "sampleSelectors": [
+          ".hover\\:bg-primary\\/90"
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/heading-order?application=axeAPI",
+        "nodes": 2,
+        "sampleSelectors": [
+          "h3",
+          "div:nth-child(2) > h4"
+        ]
+      },
+      {
+        "id": "label",
+        "impact": "critical",
+        "help": "Form elements must have labels",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/label?application=axeAPI",
+        "nodes": 1,
+        "sampleSelectors": [
+          "input"
+        ]
+      }
+    ],
+    "incompleteCount": 1,
+    "passes": 42
+  },
+  "checkout": {
+    "url": "/checkout",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+        "nodes": 1,
+        "sampleSelectors": [
+          ".hover\\:bg-primary\\/90"
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/heading-order?application=axeAPI",
+        "nodes": 1,
+        "sampleSelectors": [
+          "div:nth-child(2) > h4"
+        ]
+      }
+    ],
+    "incompleteCount": 1,
+    "passes": 41
+  },
+  "order-lookup": {
+    "url": "/order",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+        "nodes": 2,
+        "sampleSelectors": [
+          "a[aria-current=\"page\"]",
+          ".hover\\:bg-primary\\/90"
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/heading-order?application=axeAPI",
+        "nodes": 1,
+        "sampleSelectors": [
+          "div:nth-child(2) > h4"
+        ]
+      }
+    ],
+    "incompleteCount": 1,
+    "passes": 40
+  },
+  "product-detail": {
+    "url": "/product/0FaCatH48H9OLJTAe59A",
+    "violations": [
+      {
+        "id": "button-name",
+        "impact": "critical",
+        "help": "Buttons must have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/button-name?application=axeAPI",
+        "nodes": 1,
+        "sampleSelectors": [
+          ".border"
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+        "nodes": 1,
+        "sampleSelectors": [
+          ".hover\\:bg-primary\\/90"
+        ]
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "help": "Heading levels should only increase by one",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/heading-order?application=axeAPI",
+        "nodes": 1,
+        "sampleSelectors": [
+          "div:nth-child(2) > h4"
+        ]
+      }
+    ],
+    "incompleteCount": 1,
+    "passes": 40
+  }
+}
